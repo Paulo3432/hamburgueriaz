@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Banner da Hamburgueria -->
+    <ImageView
+        android:id="@+id/imgBanner"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:src="@drawable/hamburgueria"
+        android:scaleType="centerCrop"
+        android:contentDescription="Banner da hamburgueria" />
+    <EditText
+        android:id="@+id/nome_cliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nome do cliente" />
+
+    <!-- Adicionais -->
+    <CheckBox
+        android:id="@+id/adicional_bacon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bacon (+R$2)" />
+
+    <CheckBox
+        android:id="@+id/adicional_queijo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Queijo (+R$2)" />
+
+    <CheckBox
+        android:id="@+id/adicional_onionrings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Onion Rings (+R$3)" />
+
+    <!-- Quantidade -->
+    <TextView
+        style="@style/EstiloTexto"
+        android:text="Quantidade" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/subtrair_quantidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-" />
+
+        <TextView
+            android:id="@+id/quantidade_escolhida"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:padding="16dp" />
+
+        <Button
+            android:id="@+id/adicionar_quantidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+" />
+    </LinearLayout>
+
+    <!-- Preço total -->
+    <TextView
+        android:id="@+id/preco_total"
+        style="@style/EstiloTexto"
+        android:text="Preço Total: R$ 0" />
+
+    <!-- Resumo -->
+    <TextView
+        android:id="@+id/resumopedido"
+        style="@style/EstiloTexto"
+        android:text="Resumo do pedido" />
+
+    <!-- Enviar -->
+    <Button
+        android:id="@+id/enviar_pedido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar pedido" />
+
+</LinearLayout>
